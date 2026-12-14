@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MKCT Genix Software Solutions | Next-Gen Digital Empires</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/mkct-bee.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="vanguardBg"></canvas>
+  <div class="vignette-layer"></div>
+
+  <aside class="command-rail" aria-label="Primary Navigation">
+    <a href="index.html" class="rail-logo" aria-label="MKCT Genix Home">
+      <img src="assets/mkct-bee.png" alt="MKCT Genix">
+    </a>
+
+    <ul class="rail-nav">
+      <li>
+        <a href="#top" class="active" aria-label="Home">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+          <span class="rail-tip">HOME</span>
+        </a>
+      </li>
+      <li>
+        <a href="#about" aria-label="About">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="16" x2="12" y2="12"/><line x1="12" y1="8" x2="12.01" y2="8"/></svg>
+          <span class="rail-tip">ABOUT</span>
+        </a>
+      </li>
+      <li>
+        <a href="#services" aria-label="Services">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          <span class="rail-tip">SERVICES</span>
+        </a>
+      </li>
+      <li>
+        <a href="#process" aria-label="Process">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+          <span class="rail-tip">PROCESS</span>
+        </a>
+      </li>
+      <li>
+        <a href="#innovations" aria-label="Innovations">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          <span class="rail-tip">ECOSYSTEM</span>
+        </a>
+      </li>
+      <li>
+        <a href="#team" aria-label="Team">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          <span class="rail-tip">TEAM</span>
+        </a>
+      </li>
+      <li>
+        <a href="#contact" aria-label="Contact">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          <span class="rail-tip">CONTACT</span>
+        </a>
+      </li>
+    </ul>
+
+    <a href="https://www.mediafire.com/file/taenlxuo2ltdw7p/mkctgenix.apk/file" target="_blank" rel="noopener noreferrer" class="rail-app-btn" aria-label="Get App">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      <span class="rail-tip">GET APP</span>
+    </a>
+  </aside>
+
+  <div class="home-shell">
+    <header class="top-utility-bar">
+      <a href="index.html" class="brand-chip">
+        <img src="assets/mkct-bee.png" alt="MKCT Genix">
+        <div class="brand-chip-title">MKCT <span>GENIX</span></div>
+      </a>
+
+      <div class="utility-right">
+        <div class="world-clocks">
+          <span class="clock-item"><span class="live-dot"></span> LK <strong class="clock-lk">--:--:--</strong></span>
+          <span class="clock-item"><span class="live-dot solar"></span> JP <strong class="clock-jp">--:--:--</strong></span>
+        </div>
+        <a href="https://www.mediafire.com/file/taenlxuo2ltdw7p/mkctgenix.apk/file" target="_blank" rel="noopener noreferrer" class="top-app-cta">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          <span>Get App</span>
+        </a>
+      </div>
+
+      <div class="scroll-progress-track">
+        <div class="scroll-progress-fill" id="scrollProgress"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="container-arch hero-arch" id="top">
+        <div class="hero-split-grid">
+          <div class="reveal">
+            <div class="hero-overline">
+              <span class="live-dot"></span>
+              100% TRUSTED SOFTWARE AGENCY
+            </div>
+            <h1 class="hero-display">
+              We Engineer<br><span class="italic-gold">Next-Gen</span><br>Digital Empires.
+            </h1>
+            <p class="hero-manifesto">
+              At <strong>MKCT Genix</strong>, we transcend traditional coding. We architect highly secure, scalable, and visually breathtaking digital experiences. Entrust your visionary ideas to a team dedicated to your absolute global success.
+            </p>
+            <div class="hero-actions-row">
+              <a href="#contact" class="btn-solar">
+                <span>Start Your Project</span>
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#innovations" class="btn-platinum">
+                <span>Flagship Ecosystem</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+            <div class="hero-kpi-bar">
+              <div class="kpi-cell">
+                <strong>Global</strong>
+                <span>Standard</span>
+              </div>
+              <div class="kpi-cell">
+                <strong>100%</strong>
+                <span>Success Rate</span>
+              </div>
+              <div class="kpi-cell">
+                <strong>24/7</strong>
+                <span>Priority Support</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="deck-frame reveal">
+            <div class="deck-screen">
+              <div class="deck-slide active">
+                <img src="assets/cursoul-1.png" alt="MKCT Genix 24/7 Global Support" class="full-cover">
+              </div>
+              <div class="deck-slide">
+                <img src="assets/cursoul-2.png" alt="MKCT Genix Software Solutions Official Brand" class="full-cover">
+              </div>
+              <div class="deck-slide">
+                <img src="assets/cursoul-3.png" alt="MKCT Genix Flagship Ecosystem Platforms" class="full-cover">
+              </div>
+              <div class="deck-slide">
+                <img src="assets/cursoul-4.png" alt="MKCT Genix Global Corridor Sri Lanka and Japan" class="full-cover">
+              </div>
+            </div>
+            <div class="deck-footer-controls">
+              <div class="deck-dots">
+                <button type="button" class="deck-dot active" aria-label="Slide 1"></button>
+                <button type="button" class="deck-dot" aria-label="Slide 2"></button>
+                <button type="button" class="deck-dot" aria-label="Slide 3"></button>
+                <button type="button" class="deck-dot" aria-label="Slide 4"></button>
+              </div>
+              <div class="deck-arrows">
+                <button type="button" class="deck-arrow-btn" id="deckPrev" aria-label="Previous">&larr;</button>
+                <button type="button" class="deck-arrow-btn" id="deckNext" aria-label="Next">&rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="dual-marquee">
+          <div class="mq-lane">
+            <div class="mq-item">HTML5</div>
+            <div class="mq-item">CSS3</div>
+            <div class="mq-item">JAVASCRIPT</div>
+            <div class="mq-item">REACT NATIVE</div>
+            <div class="mq-item">NODE.JS</div>
+            <div class="mq-item">PYTHON</div>
+            <div class="mq-item">JAVA</div>
+            <div class="mq-item">PHP</div>
+            <div class="mq-item">CLOUD SQL</div>
+            <div class="mq-item">DOCKER</div>
+            <div class="mq-item">HTML5</div>
+            <div class="mq-item">CSS3</div>
+            <div class="mq-item">JAVASCRIPT</div>
+            <div class="mq-item">REACT NATIVE</div>
+            <div class="mq-item">NODE.JS</div>
+            <div class="mq-item">PYTHON</div>
+            <div class="mq-item">JAVA</div>
+            <div class="mq-item">PHP</div>
+            <div class="mq-item">CLOUD SQL</div>
+            <div class="mq-item">DOCKER</div>
+          </div>
+          <div class="mq-lane reverse">
+            <div class="mq-item">ORAVOX</div>
+            <div class="mq-item">NEXUSDROP</div>
+            <div class="mq-item">YOZARA</div>
+            <div class="mq-item">ONIBOARD</div>
+            <div class="mq-item">2026 UI/UX</div>
+            <div class="mq-item">SRI LANKA HQ</div>
+            <div class="mq-item">JAPAN LINK</div>
+            <div class="mq-item">ZERO-TRUST SECURITY</div>
+            <div class="mq-item">ORAVOX</div>
+            <div class="mq-item">NEXUSDROP</div>
+            <div class="mq-item">YOZARA</div>
+            <div class="mq-item">ONIBOARD</div>
+            <div class="mq-item">2026 UI/UX</div>
+            <div class="mq-item">SRI LANKA HQ</div>
+            <div class="mq-item">JAPAN LINK</div>
+            <div class="mq-item">ZERO-TRUST SECURITY</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-arch" id="about">
+        <div class="arch-section-head reveal">
+          <div>
+            <div class="arch-kicker">01 &mdash; IDENTITY</div>
+            <h2 class="arch-title">Who <span class="italic-gold">We Are</span></h2>
+          </div>
+          <p class="arch-lead">Bridging profound academic excellence with cutting-edge industry engineering standards to propel global businesses forward.</p>
+        </div>
+
+        <div class="about-editorial-grid">
+          <div class="about-monolith reveal">
+            <div class="seal-orbital-frame">
+              <img src="assets/mkct-official-bee.png" alt="MKCT Genix Official Seal">
+            </div>
+            <p>
+              At the forefront of digital transformation, <strong>MKCT Genix</strong> is a dynamic software engineering firm driven by a talented collective of undergraduates from the <strong>Java Institute for Advanced Technology</strong>. We bridge the gap between profound academic excellence and cutting-edge industry standards. Armed with modern tech stacks, architectural mastery, and an unrelenting passion for innovation, we engineer enterprise-grade solutions tailored to propel global businesses into the future.
+            </p>
+          </div>
+
+          <div class="plaque-stack reveal">
+            <div class="plaque-card">
+              <div class="plaque-watermark">01</div>
+              <h3>Our Mission</h3>
+              <p>To cultivate a superior business environment through advanced software engineering, elevating operational capabilities to a new dimension while securing a sustainable future.</p>
+            </div>
+            <div class="plaque-card">
+              <div class="plaque-watermark">02</div>
+              <h3>Our Vision</h3>
+              <p>To pioneer the world's finest digital products and leave a lasting, positive impact on society through the transformative power of technology.</p>
+            </div>
+            <div class="plaque-card">
+              <div class="plaque-watermark">03</div>
+              <h3>Core Values</h3>
+              <p>Unrelenting Innovation, Absolute Integrity, Engineering Excellence, and Client-Centricity. We believe in building lasting partnerships, not just software.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="partner-strip reveal">
+          <div class="partner-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ffb347" stroke-width="2.2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            <span>Uncompromised Quality &amp; Modern Tech Stacks</span>
+          </div>
+          <div class="partner-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#ff6a2b" stroke-width="2.2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Secure, Scalable, &amp; Future-Proof Architecture</span>
+          </div>
+          <div class="partner-box">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00e676" stroke-width="2.2"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></svg>
+            <span>Continuous Support &amp; Agile Methodology</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-arch" id="services">
+        <div class="arch-section-head reveal">
+          <div>
+            <div class="arch-kicker">02 &mdash; CAPABILITIES</div>
+            <h2 class="arch-title">Our <span class="italic-gold">Expertise</span></h2>
+          </div>
+          <p class="arch-lead">Comprehensive digital solutions engineered for performance, enterprise-grade security, and breathtaking aesthetics.</p>
+        </div>
+
+        <div class="kinetic-service-list">
+          <article class="kinetic-row reveal">
+            <div class="k-num">01 /</div>
+            <div class="k-title-wrap">
+              <div class="k-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h3>WebSite Development</h3>
+            </div>
+            <p class="k-desc">Next-gen responsive websites built for speed, aesthetics, and unmatched SEO performance.</p>
+            <button type="button" class="btn-discover" data-service="WebSite Development">
+              <span>DISCOVER MORE</span>
+              <span>&nearr;</span>
+            </button>
+          </article>
+
+          <article class="kinetic-row reveal">
+            <div class="k-num">02 /</div>
+            <div class="k-title-wrap">
+              <div class="k-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <h3>Web Applications</h3>
+            </div>
+            <p class="k-desc">Complex, scalable, and highly secure cloud applications engineered for your business logic.</p>
+            <button type="button" class="btn-discover" data-service="Web Applications">
+              <span>DISCOVER MORE</span>
+              <span>&nearr;</span>
+            </button>
+          </article>
+
+          <article class="kinetic-row reveal">
+            <div class="k-num">03 /</div>
+            <div class="k-title-wrap">
+              <div class="k-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+              </div>
+              <h3>Mobile Apps (React Native)</h3>
+            </div>
+            <p class="k-desc">Cross-platform mobile experiences that feel seamlessly native on both iOS and Android.</p>
+            <button type="button" class="btn-discover" data-service="Mobile Apps (React Native)">
+              <span>DISCOVER MORE</span>
+              <span>&nearr;</span>
+            </button>
+          </article>
+
+          <article class="kinetic-row reveal">
+            <div class="k-num">04 /</div>
+            <div class="k-title-wrap">
+              <div class="k-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/></svg>
+              </div>
+              <h3>UI/UX Design</h3>
+            </div>
+            <p class="k-desc">Stunning user interfaces and intuitive user experiences designed for future 2026 aesthetics.</p>
+            <button type="button" class="btn-discover" data-service="UI/UX Design">
+              <span>DISCOVER MORE</span>
+              <span>&nearr;</span>
+            </button>
+          </article>
+
+          <article class="kinetic-row reveal">
+            <div class="k-num">05 /</div>
+            <div class="k-title-wrap">
+              <div class="k-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="2" width="20" height="20" rx="2.18"/><line x1="7" y1="2" x2="7" y2="22"/><line x1="17" y1="2" x2="17" y2="22"/><line x1="2" y1="12" x2="22" y2="12"/></svg>
+              </div>
+              <h3>Media Editing</h3>
+            </div>
+            <p class="k-desc">Professional video and photo post-production for brands to stand out in the digital space.</p>
+            <button type="button" class="btn-discover" data-service="Media Editing">
+              <span>DISCOVER MORE</span>
+              <span>&nearr;</span>
+            </button>
+          </article>
+
+          <article class="kinetic-row reveal">
+            <div class="k-num">06 /</div>
+            <div class="k-title-wrap">
+              <div class="k-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </div>
+              <h3>Data Management</h3>
+            </div>
+            <p class="k-desc">Robust database architecture, secure cloud management, and real-time data processing.</p>
+            <button type="button" class="btn-discover" data-service="Data Management">
+              <span>DISCOVER MORE</span>
+              <span>&nearr;</span>
+            </button>
+          </article>
+        </div>
+      </section>
+
+      <section class="container-arch" id="process">
+        <div class="arch-section-head reveal">
+          <div>
+            <div class="arch-kicker">03 &mdash; METHODOLOGY</div>
+            <h2 class="arch-title">The Development <span class="italic-gold">Process</span></h2>
+          </div>
+          <p class="arch-lead">A transparent, agile, and highly efficient workflow designed to turn your ideas into digital reality.</p>
+        </div>
+
+        <div class="blueprint-track">
+          <div class="blueprint-conduit"></div>
+          <div class="blueprint-card reveal">
+            <div class="bp-node">01</div>
+            <h3>Ideation &amp; Strategy</h3>
+            <p>We analyze your requirements and formulate a powerful blueprint engineered for long-term growth.</p>
+          </div>
+          <div class="blueprint-card reveal">
+            <div class="bp-node">02</div>
+            <h3>UI/UX Architecture</h3>
+            <p>Crafting breathtaking, user-centric interfaces and interactive prototypes built for 2026.</p>
+          </div>
+          <div class="blueprint-card reveal">
+            <div class="bp-node">03</div>
+            <h3>Engineering &amp; Dev</h3>
+            <p>Writing clean, scalable, and highly secure production code using modern 2026 tech stacks.</p>
+          </div>
+          <div class="blueprint-card reveal">
+            <div class="bp-node">04</div>
+            <h3>Global Deployment</h3>
+            <p>Rigorous quality testing and launching your finished product seamlessly to the world.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-arch" id="innovations">
+        <div class="arch-section-head reveal">
+          <div>
+            <div class="arch-kicker">04 &mdash; ECOSYSTEM EXPANSION</div>
+            <h2 class="arch-title">Genix <span class="italic-gold">Ecosystem</span></h2>
+          </div>
+          <p class="arch-lead">Dedicated domains housing our flagship engineering marvels and client success stories.</p>
+        </div>
+
+        <div class="ecosystem-stage-grid">
+          <div class="ecosystem-narrative reveal">
+            <div>
+              <p>At MKCT Genix, our journey of digital engineering has been marked by continuous innovation and an ever-expanding catalog of groundbreaking software solutions. As our portfolio of enterprise-grade applications, robust mobile ecosystems, and advanced web platforms grows exponentially, we realized that confining our massive body of work to a single section on this corporate homepage would not do justice to the scale and complexity of our achievements. Furthermore, safeguarding the proprietary architecture and strict confidentiality agreements of our high tier clients remains our absolute priority.</p>
+              <p>Therefore, we have architected a dedicated, standalone digital ecosystem exclusively designed to showcase our diverse range of products and client success stories. This strategic separation allows us to maintain the sleek, performance-driven nature of our main corporate site while providing you with an immersive, deep-dive experience into our engineering marvels elsewhere.</p>
+              <p>Discover seamless media extraction with <strong>NexusDrop</strong>, experience next-generation secure communication with <strong>Oravox</strong>, explore future digital workflows with <strong>Yozara</strong>, and revolutionize smart input interaction with <strong>Oniboard</strong>.</p>
+            </div>
+            <div>
+              <a href="https://mkctgenixcollection.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-solar">
+                <span>Explore Full Ecosystem</span>
+                <span>&nearr;</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="holo-deck reveal">
+            <div class="holo-preview">
+              <div class="holo-preview-tag" id="holoTag">FLAGSHIP PLATFORM &bull; LIVE</div>
+              <div>
+                <h3 id="holoTitle">Oravox</h3>
+                <p id="holoDesc">Next-Gen Secure Communication engineered by MKCT Genix for speed, privacy, and seamless connection.</p>
+              </div>
+            </div>
+
+            <div class="platform-blades">
+              <a href="https://oravox.netlify.app/" target="_blank" rel="noopener noreferrer" class="blade-link highlighted" data-tag="FLAGSHIP 01 &bull; COMMUNICATION" data-title="Oravox" data-desc="Next-Gen Secure Communication engineered by MKCT Genix for speed, privacy, and seamless connection.">
+                <div class="blade-top">
+                  <div class="blade-ico">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="22"/></svg>
+                  </div>
+                  <span>&nearr;</span>
+                </div>
+                <div>
+                  <h4>Oravox</h4>
+                  <span>Next-Gen Secure Communication</span>
+                </div>
+              </a>
+
+              <a href="https://mkctnexusdrop.netlify.app/" target="_blank" rel="noopener noreferrer" class="blade-link" data-tag="FLAGSHIP 02 &bull; MEDIA TOOLS" data-title="NexusDrop" data-desc="Universal Media Downloader crafted for lightning-fast, reliable media extraction across platforms.">
+                <div class="blade-top">
+                  <div class="blade-ico">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  </div>
+                  <span>&nearr;</span>
+                </div>
+                <div>
+                  <h4>NexusDrop</h4>
+                  <span>Universal Media Downloader</span>
+                </div>
+              </a>
+
+              <a href="https://mkctyozara.vercel.app/" target="_blank" rel="noopener noreferrer" class="blade-link" data-tag="FLAGSHIP 03 &bull; DIGITAL PLATFORM" data-title="Yozara" data-desc="Next-Gen Digital Experience Platform combining immersive interactive visuals with precision engineering.">
+                <div class="blade-top">
+                  <div class="blade-ico">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  </div>
+                  <span>&nearr;</span>
+                </div>
+                <div>
+                  <h4>Yozara</h4>
+                  <span>Next-Gen Experience Platform</span>
+                </div>
+              </a>
+
+              <a href="https://oniboardmkct.vercel.app/" target="_blank" rel="noopener noreferrer" class="blade-link" data-tag="FLAGSHIP 04 &bull; SMART INPUT" data-title="Oniboard" data-desc="Smart Custom Keyboard & Workspace Interface built for multilingual speed, power tools, and customization.">
+                <div class="blade-top">
+                  <div class="blade-ico">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M8 12h.01M12 12h.01M16 12h.01M7 16h10"/></svg>
+                  </div>
+                  <span>&nearr;</span>
+                </div>
+                <div>
+                  <h4>Oniboard</h4>
+                  <span>Smart Custom Keyboard Interface</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-arch" id="team">
+        <div class="arch-section-head reveal">
+          <div>
+            <div class="arch-kicker">05 &mdash; LEADERSHIP</div>
+            <h2 class="arch-title">The <span class="italic-gold">Visionaries</span></h2>
+          </div>
+          <p class="arch-lead">The elite engineering masterminds driving the technology of tomorrow.</p>
+        </div>
+
+        <div class="monolith-team-grid">
+          <a href="https://malithpoorna.netlify.app/" target="_blank" rel="noopener noreferrer" class="monolith-member reveal">
+            <div class="monolith-frame">
+              <span class="reticle-corner tl"></span>
+              <span class="reticle-corner br"></span>
+              <div class="member-badge live"><span class="live-dot"></span> PORTFOLIO LIVE</div>
+              <img src="assets/malith.jpg" alt="Malith Poorna">
+            </div>
+            <div class="monolith-body">
+              <div>
+                <h3>Malith Poorna</h3>
+                <div class="role-tag">CEO &amp; LEAD DEVELOPER</div>
+              </div>
+              <div class="monolith-go">&nearr;</div>
+            </div>
+          </a>
+
+          <div class="monolith-member reveal" id="yashmithaCard" role="button" tabindex="0">
+            <div class="monolith-frame">
+              <span class="reticle-corner tl"></span>
+              <span class="reticle-corner br"></span>
+              <div class="member-badge soon"><span class="live-dot solar"></span> COMING SOON</div>
+              <img src="assets/yashmitha.jpEg" alt="Yashmitha Chathurwidu">
+            </div>
+            <div class="monolith-body">
+              <div>
+                <h3>Yashmitha Chathurwidu</h3>
+                <div class="role-tag">BACKEND DEVELOPER</div>
+              </div>
+              <div class="monolith-go">&rarr;</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="container-arch" id="contact">
+        <div class="arch-section-head reveal">
+          <div>
+            <div class="arch-kicker">06 &mdash; GLOBAL STUDIO</div>
+            <h2 class="arch-title">Let's <span class="italic-gold">Connect</span></h2>
+          </div>
+          <p class="arch-lead">Ready to upgrade your digital presence? Drop us a message and let us engineer something remarkable.</p>
+        </div>
+
+        <div class="earth-command-banner reveal">
+          <div class="earth-command-info">
+            <div class="arch-kicker" style="margin:0;">GLOBAL CORRIDOR</div>
+            <h3>Sri Lanka HQ &harr; Japan Expansion</h3>
+            <p>Drag our interactive 3D Earth to explore our active headquarters in Kandy, Sri Lanka and our upcoming strategic technology hub in Japan.</p>
+            <div class="corridor-coords">
+              <div class="coord-row">
+                <span><span class="live-dot"></span> KANDY, SRI LANKA</span>
+                <strong>7.2906&deg; N, 80.6337&deg; E</strong>
+              </div>
+              <div class="coord-row">
+                <span><span class="live-dot solar"></span> TOKYO, JAPAN (SOON)</span>
+                <strong>35.6762&deg; N, 139.6503&deg; E</strong>
+              </div>
+            </div>
+          </div>
+          <div class="earth-banner-stage">
+            <div class="globe-viewport">
+              <div class="globe-mount" aria-label="Interactive 3D Earth"></div>
+              <div class="globe-pins-layer"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-studio-grid">
+          <div class="studio-card reveal">
+            <div>
+              <h3>Send us a Message</h3>
+              <p class="studio-sub">Tell us about your project requirements and our team will respond directly.</p>
+              <form id="contactForm" novalidate>
+                <div class="field-row">
+                  <input type="text" id="contactName" class="studio-input" placeholder="Your Name" required autocomplete="off">
+                </div>
+                <div class="field-row">
+                  <input type="email" id="contactEmail" class="studio-input" placeholder="Your Email" required autocomplete="off">
+                </div>
+                <div class="field-row">
+                  <textarea id="contactMessage" class="studio-input" placeholder="Your Message" required></textarea>
+                </div>
+                <button type="submit" id="sendMsgBtn" class="btn-send-studio">
+                  <span>Send Message</span>
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+                </button>
+                <div id="msgStatus" class="msg-status"></div>
+              </form>
+            </div>
+          </div>
+
+          <div class="map-column-stack reveal">
+            <div class="social-bar-card">
+              <div class="soc-group">
+                <a href="https://wa.me/94784274011" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="WhatsApp" title="WhatsApp">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+                </a>
+                <a href="https://www.youtube.com/@MKCTGenixSoftwareSolution" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="YouTube" title="YouTube">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg>
+                </a>
+                <a href="https://web.facebook.com/profile.php?id=100092850545470" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="Facebook" title="Facebook">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/mkct-genix-187263292/" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="LinkedIn" title="LinkedIn">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="https://github.com/mkct-genix-software-solution" target="_blank" rel="noopener noreferrer" class="soc-btn" aria-label="GitHub" title="GitHub">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </a>
+              </div>
+              <a href="https://wa.me/94784274011" target="_blank" rel="noopener noreferrer" class="hotline-link">
+                <span class="live-dot"></span>
+                +94 78 427 4011
+              </a>
+            </div>
+
+            <div class="map-studio-card">
+              <div class="map-top-row">
+                <h4>Our Location &mdash; Kandy, Sri Lanka</h4>
+                <a href="https://www.google.com/maps/place/Kandy,+Sri+Lanka/" target="_blank" rel="noopener noreferrer">Open in Maps &nearr;</a>
+              </div>
+              <div class="map-embed-box">
+                <iframe src="https://maps.google.com/maps?q=Kandy,%20Sri%20Lanka&t=&z=12&ie=UTF8&iwloc=&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Kandy Sri Lanka Location"></iframe>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="vanguard-footer">
+      <div class="v-footer-inner">
+        <div class="v-footer-top">
+          <div>
+            <img src="assets/mkct-official-full.png" alt="MKCT Genix Software Solutions" class="v-footer-logo">
+          </div>
+          <div class="v-footer-nav">
+            <a href="#about">ABOUT</a>
+            <a href="#services">EXPERTISE</a>
+            <a href="#process">PROCESS</a>
+            <a href="#innovations">ECOSYSTEM</a>
+            <a href="#team">TEAM</a>
+          </div>
+          <div class="v-footer-right">
+            <a href="https://mkctgenixcollection.netlify.app/" target="_blank" rel="noopener noreferrer" class="btn-platinum" style="padding:10px 22px;font-size:0.74rem;">
+              <span>MKCT Collection</span>
+              <span>&nearr;</span>
+            </a>
+            <div class="v-footer-socials">
+              <a href="https://www.youtube.com/@MKCTGenixSoftwareSolution" target="_blank" rel="noopener noreferrer" class="soc-btn" style="width:36px;height:36px;" aria-label="YouTube" title="YouTube"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/></svg></a>
+              <a href="https://web.facebook.com/profile.php?id=100092850545470" target="_blank" rel="noopener noreferrer" class="soc-btn" style="width:36px;height:36px;" aria-label="Facebook" title="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+              <a href="https://www.linkedin.com/in/mkct-genix-187263292/" target="_blank" rel="noopener noreferrer" class="soc-btn" style="width:36px;height:36px;" aria-label="LinkedIn" title="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+              <a href="https://github.com/mkct-genix-software-solution" target="_blank" rel="noopener noreferrer" class="soc-btn" style="width:36px;height:36px;" aria-label="GitHub" title="GitHub"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg></a>
+            </div>
+            <span style="font-family:'Space Mono',monospace;font-size:0.72rem;color:#9898a6;">SRI LANKA &mdash; JAPAN &bull; +94 78 427 4011</span>
+          </div>
+        </div>
+        <div class="v-footer-bottom">
+          <div>&copy; 2022 - 2026 MKCT Genix Software Solutions. All rights reserved.</div>
+          <div>Engineered in Kandy, Sri Lanka</div>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <button class="bot-orb-btn" id="botOrbBtn" type="button" aria-label="Open MKCT Genix Assistant">
+    <img src="assets/mkct-bee.png" alt="MKCT Genix Assistant">
+  </button>
+
+  <aside class="bot-window" id="botWindow" aria-label="MKCT Genix Assistant">
+    <div class="bot-head">
+      <div class="bot-head-brand">
+        <img src="assets/mkct-bee.png" alt="MKCT Genix">
+        <div>
+          <h4>MKCT Genix Assistant</h4>
+          <span>Online &bull; 100% Trusted Agency</span>
+        </div>
+      </div>
+      <button type="button" class="bot-close-btn" id="botCloseBtn">&times;</button>
+    </div>
+    <div class="bot-feed" id="botFeed"></div>
+    <div class="bot-suggestions">
+      <button type="button" class="bot-sug" data-q="Tell me about your services">Services</button>
+      <button type="button" class="bot-sug" data-q="Why choose MKCT Genix?">Why Us?</button>
+      <button type="button" class="bot-sug" data-q="Show me your ecosystem platforms">Ecosystem</button>
+      <button type="button" class="bot-sug" data-q="How do I start a project?">Start Project</button>
+    </div>
+    <div class="bot-compose">
+      <input type="text" id="chatInput" placeholder="Ask about MKCT Genix..." autocomplete="off">
+      <button type="button" id="botSendBtn">Send</button>
+    </div>
+  </aside>
+
+  <div class="vanguard-modal" id="soonModal">
+    <div class="vanguard-modal-card">
+      <div class="arch-kicker" style="margin:0;">PORTFOLIO UPDATE</div>
+      <h3>COMING SOON</h3>
+      <p><strong>Yashmitha Chathurwidu</strong> (Backend Developer) is crafting an extraordinary next-gen developer portfolio. Stay tuned for the official reveal!</p>
+      <button type="button" id="closeSoonBtn" class="btn-solar" style="padding:12px 28px;font-size:0.78rem;">Got It</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/three@0.160.0/build/three.min.js"></script>
+  <script src="js/globe-data.js"></script>
+  <script src="js/security.js"></script>
+  <script src="js/background.js"></script>
+  <script src="js/globe.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/chatbot.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
